@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalentIQ.Authentication.Api", "TalentIQ.Authentication.Api\TalentIQ.Authentication.Api.csproj", "{3E563F76-5115-4D3B-A135-8C8580AEC16C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalentIQ.Authentication.Api.Contract", "TalentIQ.Authentication.Api.Contract\TalentIQ.Authentication.Api.Contract.csproj", "{9BD7E508-BD15-4F3E-964C-BE780F967447}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalentIQ.Authentication.Application", "TalentIQ.Authentication.Application\TalentIQ.Authentication.Application.csproj", "{5CC43499-5653-40C3-BB89-8C6C615DD1C4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{B3BD8826-4186-4A94-8AEB-0A8531CA8D6E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{BBDD3692-C026-42CB-90F0-50F6AAA5CFB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalentIQ.Authentication.Core", "TalentIQ.Authentication.Core\TalentIQ.Authentication.Core.csproj", "{924783A4-9AC7-4B5D-9D20-BC30D598B33B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{68DB955E-2D90-46D1-9A26-F696B3DE50E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalentIQ.Authentication.Infrastructure", "TalentIQ.Authentication.Infrastructure\TalentIQ.Authentication.Infrastructure.csproj", "{760B5C33-9138-4A2F-91BD-96EB76D93B32}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E563F76-5115-4D3B-A135-8C8580AEC16C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E563F76-5115-4D3B-A135-8C8580AEC16C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E563F76-5115-4D3B-A135-8C8580AEC16C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E563F76-5115-4D3B-A135-8C8580AEC16C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BD7E508-BD15-4F3E-964C-BE780F967447}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BD7E508-BD15-4F3E-964C-BE780F967447}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BD7E508-BD15-4F3E-964C-BE780F967447}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BD7E508-BD15-4F3E-964C-BE780F967447}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CC43499-5653-40C3-BB89-8C6C615DD1C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CC43499-5653-40C3-BB89-8C6C615DD1C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CC43499-5653-40C3-BB89-8C6C615DD1C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CC43499-5653-40C3-BB89-8C6C615DD1C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{924783A4-9AC7-4B5D-9D20-BC30D598B33B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{924783A4-9AC7-4B5D-9D20-BC30D598B33B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{924783A4-9AC7-4B5D-9D20-BC30D598B33B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{924783A4-9AC7-4B5D-9D20-BC30D598B33B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{760B5C33-9138-4A2F-91BD-96EB76D93B32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{760B5C33-9138-4A2F-91BD-96EB76D93B32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{760B5C33-9138-4A2F-91BD-96EB76D93B32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{760B5C33-9138-4A2F-91BD-96EB76D93B32}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3E563F76-5115-4D3B-A135-8C8580AEC16C} = {BBDD3692-C026-42CB-90F0-50F6AAA5CFB4}
+		{9BD7E508-BD15-4F3E-964C-BE780F967447} = {BBDD3692-C026-42CB-90F0-50F6AAA5CFB4}
+		{5CC43499-5653-40C3-BB89-8C6C615DD1C4} = {BBDD3692-C026-42CB-90F0-50F6AAA5CFB4}
+		{924783A4-9AC7-4B5D-9D20-BC30D598B33B} = {B3BD8826-4186-4A94-8AEB-0A8531CA8D6E}
+		{760B5C33-9138-4A2F-91BD-96EB76D93B32} = {68DB955E-2D90-46D1-9A26-F696B3DE50E6}
+	EndGlobalSection
+EndGlobal
